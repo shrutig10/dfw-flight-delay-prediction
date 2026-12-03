@@ -1,0 +1,4 @@
+partition,start_date,end_date,records
+train,2025-10-01,2026-05-31,196883
+validation,2026-06-01,2026-07-31,54577
+test,2026-08-01,2026-09-30,53262
