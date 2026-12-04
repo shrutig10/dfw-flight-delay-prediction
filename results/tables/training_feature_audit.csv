@@ -1,0 +1,9 @@
+feature,dtype,missing_count,missing_percent,unique_values
+Reporting_Airline,string,0,0.0,11
+Dest,string,0,0.0,183
+Month,int64,0,0.0,8
+DayOfWeek,int64,0,0.0,7
+CRSDepTime,int64,0,0.0,1028
+CRSArrTime,int64,0,0.0,1120
+CRSElapsedTime,float64,0,0.0,294
+Distance,float64,0,0.0,170

@@ -1,0 +1,7 @@
+check,records
+Nonpositive distance,0
+Nonpositive scheduled duration,0
+Invalid CRSDepTime,0
+CRSDepTime equals 2400,0
+Invalid CRSArrTime,0
+CRSArrTime equals 2400,0
