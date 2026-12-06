@@ -1,0 +1,5 @@
+model,mean_cv_ap,std_cv_ap,total_search_seconds,best_parameters
+logistic_regression,0.3530483008423708,0.036958350833435016,7.231164124999999,"{""classifier__class_weight"": null, ""classifier__C"": 1.0}"
+decision_tree,0.3336898069593777,0.025663725646364138,12.485635958,"{""classifier__min_samples_leaf"": 100, ""classifier__max_depth"": 8, ""classifier__class_weight"": ""balanced""}"
+random_forest,0.3526412502340149,0.0337480771970649,126.776066375,"{""classifier__min_samples_leaf"": 20, ""classifier__max_features"": ""sqrt"", ""classifier__max_depth"": null, ""classifier__class_weight"": null}"
+hist_gradient_boosting,0.35285396264901886,0.032059695980818405,95.03178941700003,"{""classifier__min_samples_leaf"": 20, ""classifier__max_leaf_nodes"": 7, ""classifier__max_iter"": 200, ""classifier__learning_rate"": 0.1, ""classifier__l2_regularization"": 0.0}"

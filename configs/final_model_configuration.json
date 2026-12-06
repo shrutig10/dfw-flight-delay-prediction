@@ -1,0 +1,53 @@
+{
+  "model": "random_forest",
+  "classifier_parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 20,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 200,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "threshold": 0.2266980115825485,
+  "feature_columns": [
+    "Reporting_Airline",
+    "Dest",
+    "Distance",
+    "CRSElapsedTime",
+    "departure_sin",
+    "departure_cos",
+    "arrival_sin",
+    "arrival_cos",
+    "month_sin",
+    "month_cos",
+    "weekday_sin",
+    "weekday_cos"
+  ],
+  "training_period": [
+    "2025-10-01",
+    "2026-05-31"
+  ],
+  "validation_period": [
+    "2026-06-01",
+    "2026-07-31"
+  ],
+  "test_period": [
+    "2026-08-01",
+    "2026-09-30"
+  ],
+  "model_selection_metric": "validation average precision",
+  "threshold_selection_metric": "validation F1"
+}

@@ -1,0 +1,75 @@
+{
+  "logistic_regression": {
+    "classifier__C": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "classifier__class_weight": [
+      null,
+      "balanced"
+    ]
+  },
+  "decision_tree": {
+    "classifier__max_depth": [
+      4,
+      8,
+      12,
+      16
+    ],
+    "classifier__min_samples_leaf": [
+      20,
+      100,
+      500
+    ],
+    "classifier__class_weight": [
+      null,
+      "balanced"
+    ]
+  },
+  "random_forest": {
+    "classifier__max_depth": [
+      8,
+      16,
+      null
+    ],
+    "classifier__min_samples_leaf": [
+      5,
+      20,
+      100
+    ],
+    "classifier__max_features": [
+      "sqrt",
+      0.5
+    ],
+    "classifier__class_weight": [
+      null,
+      "balanced"
+    ]
+  },
+  "hist_gradient_boosting": {
+    "classifier__learning_rate": [
+      0.03,
+      0.1
+    ],
+    "classifier__max_iter": [
+      100,
+      200
+    ],
+    "classifier__max_leaf_nodes": [
+      7,
+      15,
+      31
+    ],
+    "classifier__min_samples_leaf": [
+      20,
+      100
+    ],
+    "classifier__l2_regularization": [
+      0.0,
+      1.0,
+      10.0
+    ]
+  }
+}
